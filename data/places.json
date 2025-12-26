@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "agra",
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "shortDescription": "Home of the iconic Taj Mahal.",
+    "longDescription": "A short distance away lies the Agra Fort, a UNESCO World Heritage Site known for its red sandstone walls, palaces, and chambers that once housed powerful Mughal emperors. Adding to the city’s beauty are Mehtab Bagh, offering perfect sunset views of the Taj, and the tomb of Itimad-ud-Daulah, often called the “Baby Taj.” As you explore the narrow lanes, you’ll encounter traditional sweet shops selling Agra’s famous petha, marble handicraft artisans, and vibrant markets that preserve centuries-old artistry.",
+    "heroImage": "/images/Agra/taj-mahal.jpg",
+    "climate": "Tropical",
+    "bestTimeToVisit": "October - March",
+    "advice": {
+      "whatToWear": "Light cotton wear in summer. A light jacket in winter mornings/evenings. Comfortable walking shoes for monuments.",
+      "skincare": "Use SPF 30+ sunscreen; Taj Mahal marble reflects sunlight. Hydrating lip balm in winter.",
+      "localFood": [
+        "Petha (Agra sweet)",
+        "Bedai-kachori and jalebi",
+        "Mughlai dishes like kebabs and biryani"
+      ],
+      "healthSafety": "Crowded tourist spots, keep valuables secure. Stay hydrated and avoid midday heat.",
+      "beautifulPlaces": [
+        "Taj Mahal (sunrise/sunset view)",
+        "Agra Fort",
+        "Mehtab Bagh (riverfront Taj view)"
+      ],
+      "funActivities": [
+        "Tonga ride around old Agra",
+        "Photography near the Yamuna",
+        "Day trip to Fatehpur Sikri"
+      ]
+    }
+  },
+  {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "shortDescription": "City of dreams and Bollywood capital.",
+    "longDescription": "Mumbai is famous for its fast life, Bollywood, beaches, monsoon and historic landmarks.",
+    "heroImage": "/images/Mumbai/gateway-of-India.jpg",
+    "climate": "Coastal",
+    "bestTimeToVisit": "November - February",
+    "advice": {
+      "whatToWear": "Breathable cotton clothes. Avoid heavy fabrics because of humidity. Light jacket for monsoon.",
+      "skincare": "Oil-free sunscreen, wet wipes, hydrating face wash. Hair serum to manage humidity.",
+      "localFood": [
+        "Vada pav and misal pav",
+        "Seafood dishes",
+        "Bombay sandwich and pav bhaji"
+      ],
+      "healthSafety": "Use official taxis/metro late at night. Avoid low-lying areas during heavy rain.",
+      "beautifulPlaces": [
+        "Gateway of India and Colaba",
+        "Marine Drive at sunset",
+        "Bandra Bandstand"
+      ],
+      "funActivities": [
+        "Cafe hopping in Bandra/Fort",
+        "Late-night drive on Marine Drive",
+        "Ferry ride from Gateway"
+      ]
+    }
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "state": "Goa",
+    "shortDescription": "Beaches, nightlife, seafood and sunsets.",
+    "longDescription": "Goa is known for sandy beaches, vibrant nightlife, historic churches and water sports.",
+    "heroImage": "/images/Goa/DudhsagarWaterfall.jpg",
+    "climate": "Tropical",
+    "bestTimeToVisit": "November - February",
+    "advice": {
+      "whatToWear": "Shorts, dresses, swimwear, light cotton. Shrug or scarf for churches. Comfortable sandals.",
+      "skincare": "High SPF waterproof sunscreen and aloe vera gel for sun exposure.",
+      "localFood": [
+        "Goan fish curry",
+        "Vindaloo and xacuti",
+        "Bebinca dessert"
+      ],
+      "healthSafety": "Follow beach lifeguard flags, avoid swimming far at night, stay hydrated.",
+      "beautifulPlaces": [
+        "Baga, Anjuna and Palolem beaches",
+        "Old Goa churches",
+        "Chapora and Aguada forts"
+      ],
+      "funActivities": [
+        "Water sports",
+        "Night markets",
+        "Scooter rides exploring beaches and villages"
+      ]
+    }
+  },
+  {
+    "slug": "ladakh",
+    "name": "Ladakh",
+    "state": "Jammu & Kashmir",
+    "shortDescription": "Heaven for mountain lovers.",
+    "longDescription": "Ladakh offers barren landscapes, monasteries, crystal clear lakes and thrilling adventure.",
+    "heroImage": "/images/Ladakh/Landscape.jpeg",
+    "climate": "Cold desert",
+    "bestTimeToVisit": "June - September",
+    "advice": {
+      "whatToWear": "Heavy woollens, thermal innerwear, gloves and thick jacket. Wear layers for temperature changes.",
+      "skincare": "Strong SPF 50+ sunscreen. Intensive moisturizer and lip balm for dry air.",
+      "localFood": [
+        "Momos and thukpa",
+        "Butter tea",
+        "Skyu (local dish)"
+      ],
+      "healthSafety": "Acclimatise for 1-2 days. Avoid alcohol at the start. Carry medicines for altitude sickness.",
+      "beautifulPlaces": [
+        "Pangong Lake",
+        "Khardung La",
+        "Nubra Valley"
+      ],
+      "funActivities": [
+        "Camel rides in Nubra",
+        "Adventure biking",
+        "Stargazing"
+      ]
+    }
+  },
+  {
+    "slug": "darjeeling",
+    "name": "Darjeeling",
+    "state": "West Bengal",
+    "shortDescription": "Queen of the Hills.",
+    "longDescription": "Darjeeling is known for tea gardens, the toy train, Kanchenjunga views and serene weather.",
+    "heroImage": "/images/Darjeeling/Darjeeling1.jpg",
+    "climate": "Temperate",
+    "bestTimeToVisit": "March - May",
+    "advice": {
+      "whatToWear": "Light jackets in summer, heavier woollens in winter. Good shoes for slopes.",
+      "skincare": "Moisturizer for cool winds, lip balm and sunscreen on clear days.",
+      "localFood": [
+        "Darjeeling tea",
+        "Momos",
+        "Thukpa"
+      ],
+      "healthSafety": "Roads can be foggy, choose careful drivers. Watch for monkeys near viewpoints.",
+      "beautifulPlaces": [
+        "Tiger Hill sunrise",
+        "Tea gardens",
+        "Batasia Loop"
+      ],
+      "funActivities": [
+        "Toy train ride",
+        "Tea tasting",
+        "Walks on Mall Road"
+      ]
+    }
+  },
+  {
+    "slug": "coorg",
+    "name": "Coorg",
+    "state": "Karnataka",
+    "shortDescription": "Scotland of India.",
+    "longDescription": "Coorg is famous for coffee estates, waterfalls, misty hills and peaceful nature.",
+    "heroImage": "/images/Coorg/coffe-plantation.jpg",
+    "climate": "Tropical",
+    "bestTimeToVisit": "October - March",
+    "advice": {
+      "whatToWear": "Light jackets, trekking shoes and a raincoat during monsoon.",
+      "skincare": "Mosquito repellent, sunscreen for hikes and moisturizer for evenings.",
+      "localFood": [
+        "Pandi curry",
+        "Akki roti",
+        "Filter coffee"
+      ],
+      "healthSafety": "Watch out for leeches on treks. Avoid slippery rocks near waterfalls.",
+      "beautifulPlaces": [
+        "Abbey Falls",
+        "Raja's Seat",
+        "Coffee estates"
+      ],
+      "funActivities": [
+        "Coffee plantation tours",
+        "Nature treks",
+        "Campfires at homestays"
+      ]
+    }
+  },
+  {
+    "slug": "rishikesh",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "shortDescription": "Yoga capital and adventure hotspot.",
+    "longDescription": "Rishikesh is famous for river rafting, yoga, Ganga aarti and peaceful mountain retreats.",
+    "heroImage": "/images/Rishikesh/Trayambkeshwar-Temple.jpg",
+    "climate": "Subtropical",
+    "bestTimeToVisit": "September - November",
+    "advice": {
+      "whatToWear": "Modest clothes near temples, sportswear for rafting and treks.",
+      "skincare": "Sunscreen for rafting, moisturizer for evenings and mosquito repellent.",
+      "localFood": [
+        "Aloo puri",
+        "Street chaat",
+        "Healthy cafe food"
+      ],
+      "healthSafety": "Only raft with licensed operators. Do not go too close to strong river currents.",
+      "beautifulPlaces": [
+        "Lakshman Jhula",
+        "Parmarth Niketan Ganga aarti",
+        "Neer Garh waterfalls"
+      ],
+      "funActivities": [
+        "River rafting",
+        "Camping",
+        "Yoga workshops"
+      ]
+    }
+  },
+  {
+    "slug": "shimla-manali",
+    "name": "Shimla & Manali",
+    "state": "Himachal Pradesh",
+    "shortDescription": "Snow mountains, scenic drives and nature.",
+    "longDescription": "Shimla and Manali offer snow, pine forests, colonial charm and mountain adventures.",
+    "heroImage": "/images/Shimla-Manali/manali1.jpg",
+    "climate": "Alpine",
+    "bestTimeToVisit": "December - February",
+    "advice": {
+      "whatToWear": "Heavy jackets, gloves, snow boots and woollen caps. Use layers.",
+      "skincare": "Moisturizer for dry winters, sunscreen for snow glare.",
+      "localFood": [
+        "Siddu",
+        "Himachali dham",
+        "Momos"
+      ],
+      "healthSafety": "Be careful on snow and ice. Follow local instructions during snowfall.",
+      "beautifulPlaces": [
+        "Solang Valley",
+        "Mall Road",
+        "Old Manali"
+      ],
+      "funActivities": [
+        "Snow activities",
+        "Cable car ride",
+        "Riverside cafes"
+      ]
+    }
+  },
+  {
+    "slug": "varanasi",
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "shortDescription": "Spiritual capital of India.",
+    "longDescription": "Varanasi is known for its ghats, temples, Ganga aarti and ancient culture.",
+    "heroImage": "/images/Varanasi/Kashi Vishwanath Temple_.jpeg",
+    "climate": "Humid subtropical",
+    "bestTimeToVisit": "November - February",
+    "advice": {
+      "whatToWear": "Modest clothing for temples. Comfortable footwear for ghats.",
+      "skincare": "Sunscreen for boat rides and hand sanitizer for markets.",
+      "localFood": [
+        "Kachori-sabzi",
+        "Banarasi lassi",
+        "Paan"
+      ],
+      "healthSafety": "Ghats and steps can be slippery. Drink only bottled or filtered water.",
+      "beautifulPlaces": [
+        "Dashashwamedh Ghat aarti",
+        "Sunrise boat ride",
+        "Kashi Vishwanath Temple"
+      ],
+      "funActivities": [
+        "Boat rides",
+        "Walking tours in old lanes",
+        "Shopping for sarees"
+      ]
+    }
+  }
+]  

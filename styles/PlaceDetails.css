@@ -1,0 +1,43 @@
+.PlaceDetail{
+  padding: 1.5rem;
+}
+
+.PlaceDetail_back {
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: #1565c0;
+}
+
+.place-detail__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.place-detail__hero img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 380px;
+}
+
+.PlaceDetail__state {
+  margin-top: 0.25rem;
+  color: #777;
+}
+
+.PlaceDetail__state{
+  margin-top: 1.5rem;
+}
+
+.PlaceDetail__section ul {
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .place-detail__hero {
+    grid-template-columns: 1fr;
+  }
+}
